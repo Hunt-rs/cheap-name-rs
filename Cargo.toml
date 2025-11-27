@@ -1,0 +1,16 @@
+[package]
+name = "cheap-name"
+version = "0.1.0"
+edition = "2024"
+description = "find a cheap Solidity function selector name, save gas on external calls"
+author = "0xNetero"
+license = "MIT"
+
+[[bin]]
+name = "cheap-name"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+sha3 = "0.10"
+hex = "0.4"
